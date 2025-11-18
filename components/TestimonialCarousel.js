@@ -80,7 +80,7 @@ export default function TestimonialCarousel({ testimonials }) {
               transition={{ delay: 0.4 }}
               style={{ fontSize: '1.3rem', lineHeight: '1.8', color: '#334155' }}
             >
-              "{testimonials[currentIndex].quote}"
+              &quot;{testimonials[currentIndex].quote}&quot;
             </motion.p>
 
             <motion.div

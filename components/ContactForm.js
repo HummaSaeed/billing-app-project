@@ -146,7 +146,7 @@ export default function ContactForm() {
             style={{ borderRadius: '12px' }}
           >
             <CheckCircle size={20} className="me-2" />
-            Thank you! Your message has been sent. We'll get back to you soon.
+            Thank you! Your message has been sent. We&apos;ll get back to you soon.
           </motion.div>
         )}
         {submitStatus === 'error' && (

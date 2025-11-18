@@ -87,7 +87,7 @@ export default function TherapistPage({ params }) {
 
                   <h4 className="fw-bold mt-5 mb-3">Approach to Therapy</h4>
                   <p>
-                    {therapist.name} uses evidence-based therapeutic approaches tailored to each client's unique needs. 
+                    {therapist.name} uses evidence-based therapeutic approaches tailored to each client&apos;s unique needs. 
                     With {therapist.experience} of experience, {therapist.name.split(' ')[0]} creates a safe, 
                     non-judgmental space where clients can explore their thoughts, feelings, and experiences.
                   </p>

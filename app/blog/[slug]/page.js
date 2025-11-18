@@ -76,11 +76,11 @@ export default function BlogPostPage({ params }) {
                     <ul>
                       <li>Professional mental health support is available and effective</li>
                       <li>Early intervention can make a significant difference</li>
-                      <li>There's no shame in seeking help for mental health concerns</li>
+                      <li>There&apos;s no shame in seeking help for mental health concerns</li>
                       <li>Treatment is personalized to meet your unique needs</li>
                     </ul>
                     <p className="mt-4">
-                      If you or someone you know is struggling with mental health concerns, don't hesitate to reach out. Our team of experienced therapists is here to help you on your journey to better mental health.
+                      If you or someone you know is struggling with mental health concerns, don&apos;t hesitate to reach out. Our team of experienced therapists is here to help you on your journey to better mental health.
                     </p>
                   </div>
                 </div>
@@ -88,7 +88,7 @@ export default function BlogPostPage({ params }) {
 
               <div className="mt-5 p-4 bg-light rounded">
                 <h4 className="fw-bold mb-3">Ready to Get Started?</h4>
-                <p>If this article resonated with you, consider reaching out to one of our therapists. We're here to support you on your mental health journey.</p>
+                <p>If this article resonated with you, consider reaching out to one of our therapists. We&apos;re here to support you on your mental health journey.</p>
                 <Link href="/contact" className="btn btn-primary">
                   Book an Appointment →
                 </Link>

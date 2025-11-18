@@ -51,7 +51,7 @@ export default function ContactPage() {
           >
             <h1 className="display-4 fw-bold mb-4">Get In Touch</h1>
             <p className="lead mb-0" style={{ fontSize: '1.3rem', opacity: 0.95 }}>
-              We're here to help you on your mental health journey. Reach out to us today.
+              We&apos;re here to help you on your mental health journey. Reach out to us today.
             </p>
           </motion.div>
         </div>
@@ -131,7 +131,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="fw-bold mb-0">Send Us a Message</h3>
-                      <p className="text-muted small mb-0">Fill out the form below and we'll get back to you</p>
+                      <p className="text-muted small mb-0">Fill out the form below and we&apos;ll get back to you</p>
                     </div>
                   </div>
                   <ContactForm />
@@ -188,7 +188,7 @@ export default function ContactPage() {
                     <div>
                       <h5 className="fw-bold mb-3">Emergency Resources</h5>
                       <p className="small text-muted mb-3">
-                        If you're experiencing a mental health emergency, please call:
+                        If you&apos;re experiencing a mental health emergency, please call:
                       </p>
                       <div className="mb-3">
                         <strong className="d-block mb-1">988 Suicide & Crisis Lifeline</strong>

@@ -78,7 +78,7 @@ export default function Home() {
               Why Choose <span style={{ color: '#f97316' }}>Healing Minds</span>?
             </h2>
             <p className="section-subtitle mb-0">
-              We're committed to providing compassionate, evidence-based mental health care that empowers you on your journey to wellness
+              We&apos;re committed to providing compassionate, evidence-based mental health care that empowers you on your journey to wellness
             </p>
           </motion.div>
           <motion.div 
